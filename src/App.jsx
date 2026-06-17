@@ -256,7 +256,7 @@ function HeroCarousel() {
 
   const getRoleStyle = (role) => {
     const base = { position: "absolute", aspectRatio: "0.6/1", transition: "transform 650ms cubic-bezier(0.4,0,0.2,1), filter 650ms cubic-bezier(0.4,0,0.2,1), opacity 650ms cubic-bezier(0.4,0,0.2,1), left 650ms cubic-bezier(0.4,0,0.2,1), bottom 650ms cubic-bezier(0.4,0,0.2,1)", willChange: "transform, filter, opacity" };
-    if (role === "center") return { ...base, transform: `translateX(-50%) scale(${isMobile ? 1.2 : 1.6})`, filter: "none", opacity: 1, zIndex: 20, left: "50%", height: isMobile ? "58%" : "88%", bottom: isMobile ? "20%" : "0" };
+    if (role === "center") return { ...base, transform: `translateX(-50%) scale(1)`, filter: "none", opacity: 1, zIndex: 20, left: "50%", height: isMobile ? "65%" : "80%", bottom: isMobile ? "18%" : "8%" };
     if (role === "left") return { ...base, transform: "translateX(-50%) scale(1)", filter: "blur(2px)", opacity: 0.7, zIndex: 10, left: isMobile ? "18%" : "26%", height: isMobile ? "18%" : "30%", bottom: isMobile ? "30%" : "10%" };
     if (role === "right") return { ...base, transform: "translateX(-50%) scale(1)", filter: "blur(2px)", opacity: 0.7, zIndex: 10, left: isMobile ? "82%" : "74%", height: isMobile ? "18%" : "30%", bottom: isMobile ? "30%" : "10%" };
     return { ...base, transform: "translateX(-50%) scale(1)", filter: "blur(4px)", opacity: 0.4, zIndex: 5, left: "50%", height: isMobile ? "14%" : "20%", bottom: isMobile ? "30%" : "10%" };
@@ -743,6 +743,35 @@ function GlassReveal({ children, delay = 0 }) {
 }
 
 // ── COLLECTION SECTION ────────────────────────────────────────────
+const COLLECTION_ITEMS = [
+  { 
+    name: "OBSIDIAN HOODIE", 
+    price: "$120", 
+    tag: "ESSENTIAL", 
+    front: "#111111", 
+    accent: "#C9A84C", 
+    desc: "Heavyweight cotton blend. Made for the shadows.",
+    img: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500&h=700&fit=crop" 
+  },
+  { 
+    name: "VOID TEE", 
+    price: "$45", 
+    tag: "SS26", 
+    front: "#111111", 
+    accent: "#C9A84C", 
+    desc: "Minimalist design, maximum impact.",
+    img: "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=500&h=700&fit=crop" 
+  },
+  { 
+    name: "ECLIPSE CARGO", 
+    price: "$95", 
+    tag: "LIMITED", 
+    front: "#111111", 
+    accent: "#C9A84C", 
+    desc: "Utility meets luxury. Multiple pockets, zero compromises.",
+    img: "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=500&h=700&fit=crop" 
+  }
+];
 function CollectionSection() {
   return (
     <section id="collection" style={{ background: DARK, padding: "clamp(60px,10vw,140px) clamp(20px,6vw,80px)" }}>
